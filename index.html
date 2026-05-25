@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recruit AI — Hire Engineers on Autopilot</title>
+  <meta name="description" content="Hire engineers on autopilot with Recruit AI, without any monthly fees. Resume screening, smart checking, automatic interviews — the AI does it all." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== PRELOADER (SIGNATURE) ===== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="signature-container">
+        <svg viewBox="0 0 200 100" class="signature-svg" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <!-- "Recruit" -->
+          <path class="sig-path sig-recruit" d="M 25 65 C 20 45, 30 25, 40 25 C 48 25, 46 42, 38 46 C 30 50, 26 65, 30 68 C 35 72, 42 65, 46 55 C 49 50, 52 50, 54 55 C 56 60, 55 64, 59 64 C 62 64, 65 54, 68 56 C 70 58, 68 64, 71 64 C 73 64, 75 54, 78 54 C 80 54, 79 64, 82 64 C 85 64, 87 54, 89 54 C 91 54, 89 64, 92 64 C 94 64, 96 54, 98 54 C 100 54, 98 64, 101 64 C 103 64, 105 54, 107 54 C 109 54, 107 64, 110 64 C 112 64, 114 38, 114 38 C 114 38, 112 64, 116 64" />
+          <!-- Cross for 't' -->
+          <path class="sig-path sig-cross" d="M 110 48 L 118 48" />
+          <!-- Dot for 'i' -->
+          <path class="sig-path sig-dot" d="M 107 43 L 107.5 43.5" />
+          <!-- "A" -->
+          <path class="sig-path sig-a" d="M 132 65 L 140 32 L 148 65" />
+          <path class="sig-path sig-a-cross" d="M 135 52 L 145 52" />
+          <!-- "I" -->
+          <path class="sig-path sig-i" d="M 152 35 L 162 35 M 157 35 L 157 65 M 152 65 L 162 65" />
+          <!-- Underline sweep -->
+          <path class="sig-path sig-underline" d="M 15 78 Q 90 68 165 74 Q 185 76 170 70" />
+        </svg>
+      </div>
+      <div class="preloader-meta">
+        <span class="preloader-tag">RECRUIT AI</span>
+        <span class="preloader-status">Initializing System...</span>
+      </div>
+    </div>
+    <div class="preloader-bg-slice slice-top"></div>
+    <div class="preloader-bg-slice slice-bottom"></div>
+  </div>
+
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="main-nav" class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <div class="logo-mark">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#000000"/>
+            <path d="M8 14L12 10L16 14L12 18Z" fill="white" opacity="0.9"/>
+            <path d="M14 10L18 14L14 18" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <span class="logo-label">RECRUIT <span class="logo-ai">AI</span></span>
+      </a>
+      <a href="#booking-section" class="nav-cta" id="nav-cta-btn">
+        Setup for Your Company
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero-section" class="hero">
+    <!-- Geometric background -->
+    <div class="hero-bg">
+      <div class="geo-grid"></div>
+      <div class="hero-gradient-orb orb-1"></div>
+      <div class="hero-gradient-orb orb-2"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content" id="hero-content">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>AI-Powered Hiring Platform</span>
+        </div>
+        <h1 class="hero-h1">
+          <span class="text-reveal-mask">
+            <span class="text-reveal-line">Hire Engineers on</span>
+          </span>
+          <span class="text-reveal-mask">
+            <span class="text-reveal-line highlight">Autopilot.</span>
+          </span>
+          <span class="text-reveal-mask">
+            <span class="text-reveal-line sub-line">With Zero Monthly Fees.</span>
+          </span>
+        </h1>
+        <p class="hero-desc">
+          From screening resumes to conducting automated interviews — our AI handles it all.
+          Set up once and enjoy unlimited hiring for life with no subscription fees.
+        </p>
+        <div class="hero-actions">
+          <a href="#how-it-works" class="btn btn-primary" id="hero-demo-btn">
+            <span>Watch Free Demo</span>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 9h10M10 5l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#pricing-section" class="btn btn-ghost" id="hero-pricing-btn">
+            Learn About One-Time Pricing
+          </a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="proof-avatars">
+            <div class="proof-av" style="background:#FF9900;">T</div>
+            <div class="proof-av" style="background:#2563EB;">I</div>
+            <div class="proof-av" style="background:#059669;">W</div>
+            <div class="proof-av" style="background:#7C3AED;">Z</div>
+            <div class="proof-av" style="background:#DC2626;">A</div>
+          </div>
+          <div class="proof-meta">
+            <span class="proof-count">150+</span>
+            <span class="proof-label">Companies already using Recruit AI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="hero-visual">
+        <div class="mockup-window">
+          <div class="mockup-chrome">
+            <div class="chrome-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="chrome-url">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1v4M6 9h.005" stroke="#059669" stroke-width="1.5" stroke-linecap="round"/><circle cx="6" cy="6" r="5" stroke="#059669" stroke-width="1"/></svg>
+              <span>app.recruitai.com/dashboard</span>
+            </div>
+          </div>
+          <div class="mockup-canvas" id="mockup-canvas">
+            <!-- Animation Phase 1: Drag & Drop -->
+            <div class="anim-phase phase-1 active" id="phase-1">
+              <div class="upload-zone" id="upload-zone">
+                <div class="upload-icon-wrap">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 4v16M8 12l8-8 8 8" stroke="#FF9900" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M4 22v4a2 2 0 002 2h20a2 2 0 002-2v-4" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <p class="upload-text">Drop resumes here</p>
+              </div>
+              <div class="flying-file" id="flying-file">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M10 1H4a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7L10 1z" fill="#FF9900" opacity="0.15" stroke="#FF9900" stroke-width="1.2"/><path d="M10 1v6h6" stroke="#FF9900" stroke-width="1.2"/></svg>
+                <span>Rahul_Resume.pdf</span>
+              </div>
+            </div>
+
+            <!-- Animation Phase 2: Processing -->
+            <div class="anim-phase phase-2" id="phase-2">
+              <div class="process-card">
+                <div class="process-spinner">
+                  <svg width="40" height="40" viewBox="0 0 40 40">
+                    <circle cx="20" cy="20" r="16" stroke="#E2E8F0" stroke-width="3" fill="none"/>
+                    <circle cx="20" cy="20" r="16" stroke="#FF9900" stroke-width="3" fill="none" stroke-dasharray="30 70" stroke-linecap="round" class="spin-circle"/>
+                  </svg>
+                </div>
+                <div class="process-info">
+                  <p class="process-title">Reading Resume...</p>
+                  <p class="process-sub">Smart Checking in progress</p>
+                  <div class="process-bar"><div class="process-bar-fill"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Animation Phase 3: Result -->
+            <div class="anim-phase phase-3" id="phase-3">
+              <div class="result-card">
+                <div class="result-top">
+                  <div class="result-avatar">RV</div>
+                  <div class="result-meta">
+                    <h4>Rahul Verma</h4>
+                    <span class="result-role">Full Stack Developer</span>
+                  </div>
+                  <div class="result-score">
+                    <svg class="score-ring" width="52" height="52" viewBox="0 0 52 52">
+                      <circle cx="26" cy="26" r="22" stroke="#E2E8F0" stroke-width="4" fill="none"/>
+                      <circle cx="26" cy="26" r="22" stroke="#059669" stroke-width="4" fill="none"
+                        stroke-dasharray="127" stroke-dashoffset="127" stroke-linecap="round"
+                        class="score-fill" transform="rotate(-90 26 26)"/>
+                    </svg>
+                    <span class="score-num">92%</span>
+                  </div>
+                </div>
+                <p class="result-verdict">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" fill="#059669"/><path d="M4.5 7l2 2 3-4" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Has authentic coding experience, no copy-pasting.
+                </p>
+                <div class="result-skills">
+                  <div class="skill-row">
+                    <span class="skill-label">React / Node.js</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-label">System Design</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+                  </div>
+                  <div class="skill-row">
+                    <span class="skill-label">Problem Solving</span>
+                    <div class="skill-track"><div class="skill-fill" data-width="91"></div></div>
+                  </div>
+                </div>
+                <button class="result-cta">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M8 2l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  View AI Interview Report
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating stat cards -->
+        <div class="stat-float sf-1">
+          <div class="sf-icon sf-icon-green">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 10l4 4 8-8" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <span class="sf-val">2,847</span>
+            <span class="sf-lab">Resumes Processed</span>
+          </div>
+        </div>
+        <div class="stat-float sf-2">
+          <div class="sf-icon sf-icon-orange">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1l2.2 4.5 5 .7-3.6 3.5.85 4.95L8 12.4l-4.45 2.25.85-4.95L.8 6.2l5-.7L8 1z" fill="#FF9900"/></svg>
+          </div>
+          <div>
+            <span class="sf-val">98.5%</span>
+            <span class="sf-lab">Accuracy Rate</span>
+          </div>
+        </div>
+        <div class="stat-float sf-3">
+          <div class="sf-icon sf-icon-blue">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5" r="3" stroke="#2563EB" stroke-width="1.5"/><path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <span class="sf-val">150+</span>
+            <span class="sf-lab">Companies Trust Us</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works" class="steps-section">
+    <div class="container">
+      <div class="section-head" id="steps-head">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-h2">How Does It Work?</h2>
+        <p class="section-p">Turn hours of headache into minutes — in just 4 simple steps</p>
+      </div>
+
+      <div class="steps-timeline">
+        <!-- Step 1 -->
+        <div class="step-row reveal-step" id="step-1">
+          <div class="step-num-col">
+            <div class="step-num">01</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-card-col">
+            <div class="step-card">
+              <div class="step-card-visual">
+                <div class="vis-upload">
+                  <div class="file-stack">
+                    <div class="f-item f-1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="2" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.2"/><path d="M6 8h8M6 11h5" stroke="#FB923C" stroke-width="1" stroke-linecap="round"/></svg></div>
+                    <div class="f-item f-2"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="2" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.2"/><path d="M6 8h8M6 11h5" stroke="#FB923C" stroke-width="1" stroke-linecap="round"/></svg></div>
+                    <div class="f-item f-3"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="2" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.2"/><path d="M6 8h8M6 11h5" stroke="#FB923C" stroke-width="1" stroke-linecap="round"/></svg></div>
+                    <div class="f-item f-4"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="2" width="16" height="16" rx="2" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.2"/><path d="M6 8h8M6 11h5" stroke="#FB923C" stroke-width="1" stroke-linecap="round"/></svg></div>
+                  </div>
+                  <div class="upload-target-box">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 5v10M7 10l5-5 5 5" stroke="#FF9900" stroke-width="2" stroke-linecap="round"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </div>
+                </div>
+              </div>
+              <div class="step-card-info">
+                <h3>Upload 500 Resumes at Once</h3>
+                <p>No need for HR to open 500 CVs one by one. Drag and drop all resumes at once; our system parses them in just <strong>1 minute</strong> without breaking a sweat.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-row reveal-step" id="step-2">
+          <div class="step-num-col">
+            <div class="step-num">02</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-card-col">
+            <div class="step-card">
+              <div class="step-card-visual">
+                <div class="vis-compare">
+                  <div class="cmp-col cmp-fake">
+                    <div class="cmp-head"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" fill="#FEE2E2"/><path d="M5 5l4 4M9 5L5 9" stroke="#EF4444" stroke-width="1.3" stroke-linecap="round"/></svg> Fake</div>
+                    <div class="cmp-bar-wrap"><div class="cmp-bar" style="width:40%; background:#FCA5A5;"></div></div>
+                    <div class="cmp-bar-wrap"><div class="cmp-bar" style="width:75%; background:#FCA5A5;"></div></div>
+                    <div class="cmp-bar-wrap"><div class="cmp-bar" style="width:25%; background:#FCA5A5;"></div></div>
+                  </div>
+                  <div class="cmp-divider">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#FFF7ED" stroke="#FF9900" stroke-width="1.2"/><path d="M7 10h6M10 7l3 3-3 3" stroke="#FF9900" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <div class="cmp-col cmp-real">
+                    <div class="cmp-head"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" fill="#D1FAE5"/><path d="M4.5 7l2 2 3-4" stroke="#059669" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg> Real</div>
+                    <div class="cmp-bar-wrap"><div class="cmp-bar" style="width:92%; background:#6EE7B7;"></div></div>
+                    <div class="cmp-bar-wrap"><div class="cmp-bar" style="width:87%; background:#6EE7B7;"></div></div>
+                    <div class="cmp-bar-wrap"><div class="cmp-bar" style="width:95%; background:#6EE7B7;"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="step-card-info">
+                <h3>Separating Fact from Fiction (Smart Checking)</h3>
+                <p>Candidates often copy exaggerated claims from the internet into their resumes. Our AI doesn't just count keywords; it analyzes project details to identify if they <strong>truly have the skills</strong> or are just making things up.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-row reveal-step" id="step-3">
+          <div class="step-num-col">
+            <div class="step-num">03</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-card-col">
+            <div class="step-card">
+              <div class="step-card-visual">
+                <div class="vis-chat">
+                  <div class="chat-msg cm-ai">
+                    <div class="cm-avatar cm-av-ai">AI</div>
+                    <div class="cm-bubble">Tell me about your last React project?</div>
+                  </div>
+                  <div class="chat-msg cm-user">
+                    <div class="cm-bubble">I built a real-time dashboard using...</div>
+                    <div class="cm-avatar cm-av-user">RV</div>
+                  </div>
+                  <div class="chat-msg cm-ai">
+                    <div class="cm-avatar cm-av-ai">AI</div>
+                    <div class="cm-bubble cm-typing">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="step-card-info">
+                <h3>Automated AI Interviews</h3>
+                <p>Candidates who pass the screening automatically receive a test link. Our AI conducts a technical interview via live chat. If a candidate gives vague answers, the AI <strong>dives deeper</strong> with follow-up questions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step-row reveal-step" id="step-4">
+          <div class="step-num-col">
+            <div class="step-num">04</div>
+          </div>
+          <div class="step-card-col">
+            <div class="step-card">
+              <div class="step-card-visual">
+                <div class="vis-leaderboard">
+                  <div class="lb-item lb-gold">
+                    <span class="lb-pos">1</span>
+                    <div class="lb-info">
+                      <span class="lb-name">Rahul Verma</span>
+                      <span class="lb-tag">Full Stack</span>
+                    </div>
+                    <div class="lb-score-bar"><div class="lb-fill" style="width:96%;"></div></div>
+                    <span class="lb-pts">96</span>
+                  </div>
+                  <div class="lb-item lb-silver">
+                    <span class="lb-pos">2</span>
+                    <div class="lb-info">
+                      <span class="lb-name">Priya Sharma</span>
+                      <span class="lb-tag">Backend</span>
+                    </div>
+                    <div class="lb-score-bar"><div class="lb-fill" style="width:91%;"></div></div>
+                    <span class="lb-pts">91</span>
+                  </div>
+                  <div class="lb-item lb-bronze">
+                    <span class="lb-pos">3</span>
+                    <div class="lb-info">
+                      <span class="lb-name">Amit Kumar</span>
+                      <span class="lb-tag">Frontend</span>
+                    </div>
+                    <div class="lb-score-bar"><div class="lb-fill" style="width:87%;"></div></div>
+                    <span class="lb-pts">87</span>
+                  </div>
+                </div>
+              </div>
+              <div class="step-card-info">
+                <h3>Instant Candidate Leaderboard</h3>
+                <p>As soon as interviews finish, the system scores and aggregates resume data to generate a final leaderboard. The best candidates rise to the top. HR just needs to <strong>click and hire</strong> the top performers.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AI PLAYGROUND / SIMULATOR ===== -->
+  <section id="ai-playground" class="playground-section">
+    <div class="container">
+      <div class="section-head reveal-up" id="playground-head">
+        <span class="section-tag">Interactive Demo</span>
+        <h2 class="section-h2">Watch the AI Recruiter in Action</h2>
+        <p class="section-p">Witness how our AI dynamically adapts questions, detects plagiarized or vague answers, and scores candidates in real time.</p>
+      </div>
+
+      <div class="playground-wrapper reveal-up">
+        <!-- Control board / Candidate selector -->
+        <div class="playground-controls">
+          <button class="play-cand-btn active" data-candidate="sarah">
+            <div class="cand-avatar">S</div>
+            <div class="cand-info">
+              <span class="cand-name">Sarah Jenkins</span>
+              <span class="cand-role">Backend Engineer</span>
+            </div>
+            <div class="cand-status-badge live">Live Interview</div>
+          </button>
+          
+          <button class="play-cand-btn" data-candidate="vikram">
+            <div class="cand-avatar">V</div>
+            <div class="cand-info">
+              <span class="cand-name">Vikram Mehta</span>
+              <span class="cand-role">React Developer</span>
+            </div>
+            <div class="cand-status-badge queued">Up Next</div>
+          </button>
+        </div>
+
+        <div class="playground-grid">
+          <!-- Left Panel: Chat Console -->
+          <div class="chat-console">
+            <div class="console-header">
+              <div class="console-dot-indicator red"></div>
+              <span class="console-title">Robotic Chat Session</span>
+              <div class="recording-badge">● RECORDING</div>
+            </div>
+            <div class="console-messages" id="chat-messages-container">
+              <!-- Dynamically populated messages -->
+            </div>
+            <div class="console-footer">
+              <div class="thinking-status" id="thinking-status-text">AI Recruiter is silent</div>
+              <div class="console-input-bar">
+                <input type="text" id="dummy-input" placeholder="Sarah is typing..." readonly />
+                <button class="dummy-send-btn" disabled>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 2L2 6.5l4.5 2L8.5 13 14 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Panel: Live Evaluation Dashboard -->
+          <div class="eval-dashboard">
+            <div class="dash-section">
+              <h4 class="dash-title">AI Decision Analytics</h4>
+              <div class="integrity-card">
+                <div class="integrity-gauge">
+                  <svg viewBox="0 0 36 36" class="circular-chart">
+                    <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path class="circle-fill" id="integrity-circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  </svg>
+                  <div class="gauge-percentage" id="integrity-percentage">0%</div>
+                </div>
+                <div class="integrity-meta">
+                  <span class="integrity-label">Topic Mastery & Integrity Score</span>
+                  <p class="integrity-desc" id="integrity-analysis">Initializing AI analysis...</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Skills Analysis -->
+            <div class="dash-section">
+              <h4 class="dash-title">Competency Evaluation</h4>
+              <div class="eval-skills">
+                <div class="eval-skill-row">
+                  <div class="skill-meta">
+                    <span class="eval-skill-name" id="skill-1-name">System Design</span>
+                    <span class="eval-skill-val" id="skill-1-val">0%</span>
+                  </div>
+                  <div class="eval-track"><div class="eval-fill" id="skill-1-bar" style="width: 0%;"></div></div>
+                </div>
+                <div class="eval-skill-row">
+                  <div class="skill-meta">
+                    <span class="eval-skill-name" id="skill-2-name">Database Systems</span>
+                    <span class="eval-skill-val" id="skill-2-val">0%</span>
+                  </div>
+                  <div class="eval-track"><div class="eval-fill" id="skill-2-bar" style="width: 0%;"></div></div>
+                </div>
+                <div class="eval-skill-row">
+                  <div class="skill-meta">
+                    <span class="eval-skill-name" id="skill-3-name">API Performance</span>
+                    <span class="eval-skill-val" id="skill-3-val">0%</span>
+                  </div>
+                  <div class="eval-track"><div class="eval-fill" id="skill-3-bar" style="width: 0%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Audit Logs -->
+            <div class="dash-section flex-grow">
+              <h4 class="dash-title">AI Processing Feed</h4>
+              <div class="live-logs" id="live-logs-container">
+                <div class="log-entry system">[SYSTEM]: Session initialized. AI Recruiter standby.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing-section" class="pricing-section">
+    <div class="container">
+      <div class="section-head" id="pricing-head">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-h2">Unbeatable Value</h2>
+        <p class="section-p">Ditch traditional tools and choose Recruit AI — zero recurring costs</p>
+      </div>
+
+      <div class="pricing-grid reveal-up" id="pricing-grid">
+        <!-- Others column -->
+        <div class="price-col price-others">
+          <div class="price-col-head">
+            <span class="price-emoji">📦</span>
+            <h3>Other Hiring Software</h3>
+            <p class="price-col-sub">Traditional SaaS Model</p>
+          </div>
+          <div class="price-col-body">
+            <div class="price-feature pf-bad">
+              <span class="pf-label">Monthly Bill</span>
+              <span class="pf-value pf-red">₹40,000 – ₹80,000 <small>/month</small></span>
+            </div>
+            <div class="price-feature pf-bad">
+              <span class="pf-label">User Limit</span>
+              <span class="pf-value pf-red">5-10 HR users only</span>
+            </div>
+            <div class="price-feature pf-bad">
+              <span class="pf-label">Resumes & Interviews</span>
+              <span class="pf-value pf-red">Limited per month</span>
+            </div>
+            <div class="price-feature pf-bad">
+              <span class="pf-label">Data Security</span>
+              <span class="pf-value pf-red">Their servers — data leak risk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recruit AI column -->
+        <div class="price-col price-ours">
+          <div class="price-badge">⭐ RECOMMENDED</div>
+          <div class="price-col-head">
+            <span class="price-emoji">🚀</span>
+            <h3>Recruit AI</h3>
+            <p class="price-col-sub">Your Own Private System</p>
+          </div>
+          <div class="price-col-body">
+            <div class="price-feature pf-good">
+              <span class="pf-label">Monthly Bill</span>
+              <span class="pf-value pf-green">₹0 — Forever Free</span>
+              <span class="pf-note">One-time setup, lifetime access</span>
+            </div>
+            <div class="price-feature pf-good">
+              <span class="pf-label">User Limit</span>
+              <span class="pf-value pf-green">Unlimited Users</span>
+              <span class="pf-note">Add as many users as you want</span>
+            </div>
+            <div class="price-feature pf-good">
+              <span class="pf-label">Resumes & Interviews</span>
+              <span class="pf-value pf-green">Unlimited Everything</span>
+              <span class="pf-note">No caps, no restrictions</span>
+            </div>
+            <div class="price-feature pf-good">
+              <span class="pf-label">Data Security</span>
+              <span class="pf-value pf-green">100% On Your Server</span>
+              <span class="pf-note">Full data ownership and security 🔒</span>
+            </div>
+          </div>
+          <a href="#booking-section" class="btn btn-primary price-cta">Get Started Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FORM ===== -->
+  <section id="booking-section" class="booking-section">
+    <div class="container">
+      <div class="booking-wrapper reveal-up" id="booking-wrapper">
+        <div class="booking-info">
+          <span class="section-tag">Get Started</span>
+          <h2 class="booking-h2">
+            Cut Hiring Costs & Secure <span class="hero-highlight">Top Talent</span>
+          </h2>
+          <p class="booking-desc">
+            Launch your private automated hiring system today. No hidden charges, no recurring monthly bills.
+          </p>
+          <ul class="booking-checks">
+            <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" fill="#FFF7ED"/><path d="M5.5 9l2.5 2.5L12.5 7" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Unlimited Resumes Screening</li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" fill="#FFF7ED"/><path d="M5.5 9l2.5 2.5L12.5 7" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> AI-Powered Robotic Interviews</li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" fill="#FFF7ED"/><path d="M5.5 9l2.5 2.5L12.5 7" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Lifetime Access — No Subscription</li>
+            <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" fill="#FFF7ED"/><path d="M5.5 9l2.5 2.5L12.5 7" stroke="#FF9900" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> 100% Data on Your Own Server</li>
+          </ul>
+        </div>
+        <div class="booking-form-wrap">
+          <form id="booking-form" class="booking-form" autocomplete="off">
+            <div class="form-field">
+              <label for="company-name">Company Name</label>
+              <input type="text" id="company-name" name="company" placeholder="e.g. TechCorp India" required />
+            </div>
+            <div class="form-field">
+              <label for="email-address">Email Address</label>
+              <input type="email" id="email-address" name="email" placeholder="you@company.com" required />
+            </div>
+            <button type="submit" class="btn btn-submit" id="submit-btn">
+              LAUNCH YOUR PRIVATE AUTOMATIC SYSTEM
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-disclaimer">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="4" width="12" height="9" rx="2" fill="none" stroke="#94A3B8" stroke-width="1.2"/><circle cx="7" cy="9" r="1.5" fill="#94A3B8"/><path d="M4.5 4V3a2.5 2.5 0 015 0v1" stroke="#94A3B8" stroke-width="1.2"/></svg>
+              Your information is 100% safe. No spam.
+            </p>
+          </form>
+          <div class="form-success hidden" id="form-success">
+            <div class="success-check">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#FFF7ED" stroke="#FF9900" stroke-width="2"/><path d="M15 24l6 6 12-12" stroke="#FF9900" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Thank You! 🎉</h3>
+            <p>Our team will contact you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="main-footer" class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="logo-mark">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#000000"/>
+              <path d="M8 14L12 10L16 14L12 18Z" fill="white" opacity="0.9"/>
+              <path d="M14 10L18 14L14 18" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <span class="logo-label">RECRUIT <span class="logo-ai">AI</span></span>
+        </div>
+        <p>Engineering hiring, now on autopilot.</p>
+      </div>
+      <p class="footer-copy">© 2026 Recruit AI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
