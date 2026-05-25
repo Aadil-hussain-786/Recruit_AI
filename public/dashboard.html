@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Recruit AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+  <div class="dash-page">
+    <!-- Nav -->
+    <nav class="dash-nav">
+      <a href="/" class="dash-nav-brand">
+        <div class="logo-mark">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#000000"/>
+            <path d="M8 14L12 10L16 14L12 18Z" fill="white" opacity="0.9"/>
+            <path d="M14 10L18 14L14 18" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <span class="logo-label">RECRUIT <span class="logo-ai">AI</span></span>
+      </a>
+      <div class="dash-nav-right">
+        <div class="dash-user-info">
+          <div class="dash-avatar" id="dash-avatar"></div>
+          <div>
+            <div class="dash-user-name" id="dash-name">Loading...</div>
+            <div class="dash-user-email" id="dash-email"></div>
+          </div>
+        </div>
+        <button class="btn-logout" id="logout-btn">Log Out</button>
+      </div>
+    </nav>
+
+    <!-- Content -->
+    <div class="dash-content">
+      <div class="dash-welcome">
+        <h1 id="welcome-heading">Welcome!</h1>
+        <p>You are logged in to Recruit AI. Your hiring platform is ready.</p>
+        <span class="dash-provider-badge" id="provider-badge"></span>
+      </div>
+
+      <div class="dash-cards">
+        <div class="dash-card">
+          <div class="dash-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#09090B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4-4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 00-3-3.87"/>
+              <path d="M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h3>Screen Resumes</h3>
+          <p>Upload hundreds of resumes and let AI analyze them instantly.</p>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#09090B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+            </svg>
+          </div>
+          <h3>AI Interviews</h3>
+          <p>Automated technical interviews that adapt in real time.</p>
+        </div>
+        <div class="dash-card">
+          <div class="dash-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#09090B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20V10"/>
+              <path d="M18 20V4"/>
+              <path d="M6 20v-4"/>
+            </svg>
+          </div>
+          <h3>Leaderboard</h3>
+          <p>See top candidates ranked by AI scoring instantly.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>
